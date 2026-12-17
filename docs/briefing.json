@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T19:56:07.981Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T16:38:17.893Z",
+  "date": "2026-12-17",
   "model": "claude-sonnet-4-6",
   "disclaimer": "This is information, not financial advice. Short-term calls are close to a coin flip — the track record is here to show that honestly.",
   "degraded": true,
   "degradedReason": "Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
   "totals": {
     "invested": 491290.23,
-    "value": 533100.9,
-    "pnlAbs": 41810.67,
-    "pnlPct": 8.51,
+    "value": 534001.9,
+    "pnlAbs": 42711.67,
+    "pnlPct": 8.69,
     "holdings": 11,
     "priced": 11,
     "unpriced": 0
@@ -18,29 +18,23 @@
     {
       "label": "SENSEX",
       "symbol": "^BSESN",
-      "price": 83528.36,
-      "changePercent": -1.1029457
+      "price": 83527.41,
+      "changePercent": -0.011867824
     },
     {
       "label": "NIFTY 50",
       "symbol": "^NSEI",
-      "price": 25666.7,
-      "changePercent": -0.9030694
+      "price": 25660.25,
+      "changePercent": -0.025126794
     },
     {
       "label": "BANK NIFTY",
       "symbol": "^NSEBANK",
-      "price": 63250.95,
-      "changePercent": -1.2964702
+      "price": 63579.75,
+      "changePercent": 0.51983535
     }
   ],
   "valueSeries": [
-    {
-      "date": "2026-08-11",
-      "value": 538717.65,
-      "invested": 491290.23,
-      "pnlAbs": 47427.42
-    },
     {
       "date": "2026-08-12",
       "value": 538942,
@@ -574,6 +568,12 @@
       "value": 533100.9,
       "invested": 491290.23,
       "pnlAbs": 41810.67
+    },
+    {
+      "date": "2026-12-17",
+      "value": 534001.9,
+      "invested": 491290.23,
+      "pnlAbs": 42711.67
     }
   ],
   "track": {
@@ -1585,6 +1585,14 @@
       {
         "t": "2026-12-15",
         "c": 25900.6
+      },
+      {
+        "t": "2026-12-16",
+        "c": 25666.7
+      },
+      {
+        "t": "2026-12-17",
+        "c": 25660.25
       }
     ]
   },
@@ -1595,7 +1603,6 @@
   "performance": {
     "dates": [
       "2026-06-18",
-      "2026-06-29",
       "2026-06-30",
       "2026-07-01",
       "2026-07-02",
@@ -1714,130 +1721,131 @@
       "2026-12-11",
       "2026-12-12",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "you": [
       null,
       100,
-      99.71,
-      99.55,
-      99.18,
-      99.01,
       99.84,
-      98.56,
-      96.22,
-      98.02,
-      97.46,
-      96.7,
-      95.79,
-      95.62,
-      96.65,
-      96.9,
-      96.52,
-      95.67,
-      95,
-      95.03,
-      95.45,
-      94.76,
-      96.19,
-      96.54,
-      97.26,
-      98.75,
+      99.47,
+      99.3,
+      100.13,
+      98.85,
+      96.5,
+      98.31,
       97.74,
-      98.2,
-      99.63,
-      99.9,
-      99.98,
-      99.41,
-      99.46,
-      99.53,
-      98.94,
-      99.32,
-      99.41,
-      98.66,
-      99.35,
-      99.84,
-      99.56,
-      99.87,
-      98.93,
-      98.28,
-      98.71,
-      98.15,
-      98.34,
-      98.32,
-      98.09,
-      98.52,
-      98.47,
-      97.76,
-      96.9,
-      97.01,
-      96.1,
-      96.1,
-      93.81,
-      93.5,
-      94.1,
-      94.15,
-      95.13,
-      94.68,
-      95.78,
-      93.92,
-      94.15,
-      91.96,
-      91.41,
-      91.72,
-      90.13,
-      90.13,
-      91.44,
-      92.88,
-      91.72,
-      89.49,
-      90.47,
-      89.53,
-      90.43,
-      90.31,
-      90.83,
-      90.72,
-      90.51,
-      90.51,
-      89.95,
-      89.07,
-      88.77,
-      89.65,
-      89.62,
-      89.89,
-      90.8,
-      90.72,
-      95.5,
-      95.88,
-      96.76,
-      98.15,
-      98.84,
-      99.76,
-      99.76,
-      100.52,
-      100.14,
-      99.76,
-      99.57,
-      100.36,
-      99.82,
-      100.92,
-      100.72,
-      98.79,
-      98.79,
-      100.3,
-      100.92,
-      100.69,
-      101.66,
-      99.78,
-      99.82,
-      99.76,
+      96.98,
+      96.07,
+      95.9,
+      96.94,
+      97.18,
+      96.8,
+      95.95,
+      95.28,
+      95.31,
+      95.73,
+      95.04,
+      96.47,
+      96.82,
+      97.55,
+      99.04,
+      98.03,
+      98.49,
+      99.92,
       100.2,
-      99.89,
-      99.79,
-      98.11,
-      98.63,
+      100.27,
+      99.71,
+      99.75,
+      99.82,
+      99.23,
+      99.61,
+      99.7,
       98.95,
-      98.38
+      99.64,
+      100.13,
+      99.85,
+      100.17,
+      99.22,
+      98.57,
+      98.99,
+      98.44,
+      98.63,
+      98.61,
+      98.38,
+      98.81,
+      98.76,
+      98.05,
+      97.18,
+      97.3,
+      96.38,
+      96.38,
+      94.08,
+      93.77,
+      94.38,
+      94.43,
+      95.41,
+      94.96,
+      96.06,
+      94.2,
+      94.43,
+      92.23,
+      91.68,
+      91.99,
+      90.39,
+      90.39,
+      91.71,
+      93.15,
+      91.99,
+      89.76,
+      90.73,
+      89.79,
+      90.7,
+      90.57,
+      91.1,
+      90.98,
+      90.77,
+      90.77,
+      90.21,
+      89.33,
+      89.03,
+      89.91,
+      89.88,
+      90.16,
+      91.07,
+      90.99,
+      95.78,
+      96.16,
+      97.04,
+      98.44,
+      99.13,
+      100.06,
+      100.06,
+      100.81,
+      100.44,
+      100.05,
+      99.86,
+      100.66,
+      100.11,
+      101.22,
+      101.02,
+      99.08,
+      99.08,
+      100.6,
+      101.22,
+      100.98,
+      101.96,
+      100.07,
+      100.11,
+      100.05,
+      100.49,
+      100.18,
+      100.08,
+      98.39,
+      98.92,
+      99.24,
+      98.67,
+      98.83
     ],
     "tips": [
       100,
@@ -1964,7 +1972,6 @@
     ],
     "nifty": [
       100,
-      99.08,
       98.75,
       99.33,
       100.03,
@@ -2083,7 +2090,8 @@
       107.26,
       null,
       107.17,
-      null
+      106.2,
+      106.17
     ]
   },
   "holdings": [
@@ -2094,7 +2102,7 @@
       "qty": 50,
       "buyPrice": 3556.92,
       "price": 4290,
-      "dayChangePct": 0.6805914,
+      "dayChangePct": 0,
       "value": 214500,
       "invested": 177846,
       "plPct": 20.609965925576056,
@@ -3088,6 +3096,14 @@
         {
           "t": "2026-12-15",
           "c": 4261
+        },
+        {
+          "t": "2026-12-16",
+          "c": 4290
+        },
+        {
+          "t": "2026-12-17",
+          "c": 4290
         }
       ],
       "recentCalls": [
@@ -3095,9 +3111,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 0,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -0.4524886877828038,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -3146,14 +3170,6 @@
           "outcome": "unscored",
           "stockReturnPct": 0.24096385542169418,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.9560415501009611,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -3163,12 +3179,12 @@
       "exchange": "NSE",
       "qty": 500,
       "buyPrice": 45.42,
-      "price": 34.79,
-      "dayChangePct": -0.5431636,
-      "value": 17395,
+      "price": 34.67,
+      "dayChangePct": -0.34493458,
+      "value": 17335,
       "invested": 22710,
-      "plPct": -23.403786878027304,
-      "plAbs": -5315.000000000001,
+      "plPct": -23.667987670629678,
+      "plAbs": -5375,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -4154,6 +4170,14 @@
         {
           "t": "2026-12-15",
           "c": 34.98
+        },
+        {
+          "t": "2026-12-16",
+          "c": 34.79
+        },
+        {
+          "t": "2026-12-17",
+          "c": 34.67
         }
       ],
       "recentCalls": [
@@ -4161,9 +4185,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": -0.3449267030755876,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -0.9428571428571342,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -4212,14 +4244,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.6664815329075147,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.16689847009734304,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -4229,12 +4253,12 @@
       "exchange": "NSE",
       "qty": 50,
       "buyPrice": 107.89,
-      "price": 210.55,
-      "dayChangePct": -0.89432526,
-      "value": 10527.5,
+      "price": 211.2,
+      "dayChangePct": 0.30871236,
+      "value": 10560,
       "invested": 5394.5,
-      "plPct": 95.1524701084438,
-      "plAbs": 5133.000000000001,
+      "plPct": 95.75493558253775,
+      "plAbs": 5165.499999999999,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -5224,6 +5248,14 @@
         {
           "t": "2026-12-15",
           "c": 212.45
+        },
+        {
+          "t": "2026-12-16",
+          "c": 210.55
+        },
+        {
+          "t": "2026-12-17",
+          "c": 211.2
         }
       ],
       "recentCalls": [
@@ -5231,9 +5263,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 0.308715269532156,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -0.4055456003018043,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -5282,14 +5322,6 @@
           "outcome": "unscored",
           "stockReturnPct": -1.4259429622815012,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.41570438799076737,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -5299,12 +5331,12 @@
       "exchange": "NSE",
       "qty": 150,
       "buyPrice": 1226.71,
-      "price": 1240,
-      "dayChangePct": -2.4390242,
-      "value": 186000,
+      "price": 1244,
+      "dayChangePct": 0.32258064,
+      "value": 186600,
       "invested": 184006.5,
-      "plPct": 1.0833856412681042,
-      "plAbs": 1993.4999999999945,
+      "plPct": 1.4094610788205821,
+      "plAbs": 2593.4999999999945,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -6294,6 +6326,14 @@
         {
           "t": "2026-12-15",
           "c": 1271
+        },
+        {
+          "t": "2026-12-16",
+          "c": 1240
+        },
+        {
+          "t": "2026-12-17",
+          "c": 1244
         }
       ],
       "recentCalls": [
@@ -6301,9 +6341,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 0.3225806451612856,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -1.1050162970029476,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -6352,14 +6400,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.8887229275578834,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": -0.19379844961239234,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -6369,12 +6409,12 @@
       "exchange": "NSE",
       "qty": 10,
       "buyPrice": 910.85,
-      "price": 1516.2,
-      "dayChangePct": 5.087323,
-      "value": 15162,
+      "price": 1511.3,
+      "dayChangePct": -0.32316995,
+      "value": 15113,
       "invested": 9108.5,
-      "plPct": 66.45990009331942,
-      "plAbs": 6053.5,
+      "plPct": 65.9219410440797,
+      "plAbs": 6004.499999999999,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -7364,6 +7404,14 @@
         {
           "t": "2026-12-15",
           "c": 1442.8
+        },
+        {
+          "t": "2026-12-16",
+          "c": 1516.2
+        },
+        {
+          "t": "2026-12-17",
+          "c": 1511.3
         }
       ],
       "recentCalls": [
@@ -7371,9 +7419,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": -0.3231763619575334,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 1.5795133754537005,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -7422,14 +7478,6 @@
           "outcome": "unscored",
           "stockReturnPct": 0.4668155063933588,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": -3.6126507988262224,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -7439,12 +7487,12 @@
       "exchange": "NSE",
       "qty": 80,
       "buyPrice": 257.17,
-      "price": 423.2,
-      "dayChangePct": -0.8667093,
-      "value": 33856,
+      "price": 423,
+      "dayChangePct": -0.04726186,
+      "value": 33840,
       "invested": 20573.6,
-      "plPct": 64.56040751254034,
-      "plAbs": 13282.399999999998,
+      "plPct": 64.48263794377259,
+      "plAbs": 13266.399999999998,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -8434,6 +8482,14 @@
         {
           "t": "2026-12-15",
           "c": 426.9
+        },
+        {
+          "t": "2026-12-16",
+          "c": 423.2
+        },
+        {
+          "t": "2026-12-17",
+          "c": 423
         }
       ],
       "recentCalls": [
@@ -8441,9 +8497,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": -0.04725897920604405,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -0.6925695504167106,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -8492,14 +8556,6 @@
           "outcome": "unscored",
           "stockReturnPct": -2.7678783559040077,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.08322434906669063,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -8509,12 +8565,12 @@
       "exchange": "NSE",
       "qty": 16,
       "buyPrice": 628.24,
-      "price": 532.5,
-      "dayChangePct": -0.76406556,
-      "value": 8520,
+      "price": 537.8,
+      "dayChangePct": 0.99530286,
+      "value": 8604.8,
       "invested": 10051.84,
-      "plPct": -15.239398955813066,
-      "plAbs": -1531.8400000000001,
+      "plPct": -14.395772316312247,
+      "plAbs": -1447.0400000000009,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -9504,6 +9560,14 @@
         {
           "t": "2026-12-15",
           "c": 536.6
+        },
+        {
+          "t": "2026-12-16",
+          "c": 532.5
+        },
+        {
+          "t": "2026-12-17",
+          "c": 537.8
         }
       ],
       "recentCalls": [
@@ -9511,9 +9575,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 0.995305164319249,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 0.10237319683572554,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -9562,14 +9634,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.8140376266280724,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 2.7318342315554522,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -9579,12 +9643,12 @@
       "exchange": "NSE",
       "qty": 25,
       "buyPrice": 282.63,
-      "price": 264.15,
-      "dayChangePct": 0.24667701,
-      "value": 6603.75,
+      "price": 267.05,
+      "dayChangePct": 1.0978588,
+      "value": 6676.25,
       "invested": 7065.75,
-      "plPct": -6.538584014435841,
-      "plAbs": -462.00000000000045,
+      "plPct": -5.512507518663972,
+      "plAbs": -389.4999999999996,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -10574,6 +10638,14 @@
         {
           "t": "2026-12-15",
           "c": 263.5
+        },
+        {
+          "t": "2026-12-16",
+          "c": 264.15
+        },
+        {
+          "t": "2026-12-17",
+          "c": 267.05
         }
       ],
       "recentCalls": [
@@ -10581,9 +10653,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 1.0978610637895292,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 1.2511848341232312,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -10632,14 +10712,6 @@
           "outcome": "unscored",
           "stockReturnPct": -1.0177157934413872,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 1.43376027528197,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -10649,12 +10721,12 @@
       "exchange": "NSE",
       "qty": 25,
       "buyPrice": 275.06,
-      "price": 199.53,
-      "dayChangePct": 0.27136704,
-      "value": 4988.25,
+      "price": 200.21,
+      "dayChangePct": 0.34080485,
+      "value": 5005.25,
       "invested": 6876.5,
-      "plPct": -27.45946338980586,
-      "plAbs": -1888.25,
+      "plPct": -27.21224460117792,
+      "plAbs": -1871.2499999999998,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -11644,6 +11716,14 @@
         {
           "t": "2026-12-15",
           "c": 198.99
+        },
+        {
+          "t": "2026-12-16",
+          "c": 199.53
+        },
+        {
+          "t": "2026-12-17",
+          "c": 200.21
         }
       ],
       "recentCalls": [
@@ -11651,9 +11731,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 0.34080088207286696,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 1.0702206067948916,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -11702,14 +11790,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.3882471360782236,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 2.6267893157558175,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -11719,12 +11799,12 @@
       "exchange": "NSE",
       "qty": 4,
       "buyPrice": 3601.26,
-      "price": 4351.5,
-      "dayChangePct": -1.7276423,
-      "value": 17406,
+      "price": 4414.7,
+      "dayChangePct": 1.4523772,
+      "value": 17658.8,
       "invested": 14405.04,
-      "plPct": 20.83270855200679,
-      "plAbs": 3000.959999999999,
+      "plPct": 22.58764987809821,
+      "plAbs": 3253.7599999999984,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -12714,6 +12794,14 @@
         {
           "t": "2026-12-15",
           "c": 4428
+        },
+        {
+          "t": "2026-12-16",
+          "c": 4351.5
+        },
+        {
+          "t": "2026-12-17",
+          "c": 4414.7
         }
       ],
       "recentCalls": [
@@ -12721,9 +12809,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 1.4523727450304502,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 0.6589447763235778,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -12772,14 +12868,6 @@
           "outcome": "unscored",
           "stockReturnPct": 7.075918212798182,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.7534573199809325,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -12789,12 +12877,12 @@
       "exchange": "NSE",
       "qty": 80,
       "buyPrice": 415.65,
-      "price": 226.78,
-      "dayChangePct": -1.6522822,
-      "value": 18142.4,
+      "price": 226.36,
+      "dayChangePct": -0.1852007,
+      "value": 18108.8,
       "invested": 33252,
-      "plPct": -45.439672801635986,
-      "plAbs": -15109.599999999999,
+      "plPct": -45.54071935522675,
+      "plAbs": -15143.199999999997,
       "research": false,
       "stance": "Watch",
       "confidence": "Low",
@@ -13784,6 +13872,14 @@
         {
           "t": "2026-12-15",
           "c": 230.59
+        },
+        {
+          "t": "2026-12-16",
+          "c": 226.78
+        },
+        {
+          "t": "2026-12-17",
+          "c": 226.36
         }
       ],
       "recentCalls": [
@@ -13791,9 +13887,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": -0.1852015168886112,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -2.4184161745053223,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -13842,14 +13946,6 @@
           "outcome": "unscored",
           "stockReturnPct": -1.483739837398379,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 3.4047919293821005,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -13859,8 +13955,8 @@
       "exchange": "NSE",
       "qty": 0,
       "buyPrice": 0,
-      "price": 1074,
-      "dayChangePct": -4.055746,
+      "price": 1082.8,
+      "dayChangePct": 0.81937134,
       "value": null,
       "invested": 0,
       "plPct": null,
@@ -14854,6 +14950,14 @@
         {
           "t": "2026-12-15",
           "c": 1119.4
+        },
+        {
+          "t": "2026-12-16",
+          "c": 1074
+        },
+        {
+          "t": "2026-12-17",
+          "c": 1082.8
         }
       ],
       "recentCalls": [
@@ -14861,9 +14965,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 0.819366852886394,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -1.447164831164116,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -14912,14 +15024,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.601876438307658,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.25734315378471706,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -14929,8 +15033,8 @@
       "exchange": "NSE",
       "qty": 0,
       "buyPrice": 0,
-      "price": 282,
-      "dayChangePct": -0.96575946,
+      "price": 280.9,
+      "dayChangePct": -0.39007306,
       "value": null,
       "invested": 0,
       "plPct": null,
@@ -15924,6 +16028,14 @@
         {
           "t": "2026-12-15",
           "c": 284.75
+        },
+        {
+          "t": "2026-12-16",
+          "c": 282
+        },
+        {
+          "t": "2026-12-17",
+          "c": 280.9
         }
       ],
       "recentCalls": [
@@ -15931,9 +16043,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": -0.39007092198581894,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": -1.317407342350252,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -15982,14 +16102,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.4222972972973027,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.20311442112390665,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -15999,8 +16111,8 @@
       "exchange": "NSE",
       "qty": 0,
       "buyPrice": 0,
-      "price": 298.7,
-      "dayChangePct": -0.1337325,
+      "price": 304.4,
+      "dayChangePct": 1.908263,
       "value": null,
       "invested": 0,
       "plPct": null,
@@ -16994,6 +17106,14 @@
         {
           "t": "2026-12-15",
           "c": 299.1
+        },
+        {
+          "t": "2026-12-16",
+          "c": 298.7
+        },
+        {
+          "t": "2026-12-17",
+          "c": 304.4
         }
       ],
       "recentCalls": [
@@ -17001,9 +17121,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 1.908269166387666,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 1.6700066800267255,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -17052,14 +17180,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.8866995073891548,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 0.7777593910309522,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -17069,8 +17189,8 @@
       "exchange": "NSE",
       "qty": 0,
       "buyPrice": 0,
-      "price": 321.85,
-      "dayChangePct": 1.1153058,
+      "price": 330.05,
+      "dayChangePct": 2.547765,
       "value": null,
       "invested": 0,
       "plPct": null,
@@ -18064,6 +18184,14 @@
         {
           "t": "2026-12-15",
           "c": 318.3
+        },
+        {
+          "t": "2026-12-16",
+          "c": 321.85
+        },
+        {
+          "t": "2026-12-17",
+          "c": 330.05
         }
       ],
       "recentCalls": [
@@ -18071,9 +18199,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 2.547770700636942,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 1.5382248884787009,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -18122,14 +18258,6 @@
           "outcome": "unscored",
           "stockReturnPct": -0.14490653528473896,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": -2.2798074199943397,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     },
@@ -18139,8 +18267,8 @@
       "exchange": "NSE",
       "qty": 0,
       "buyPrice": 0,
-      "price": 12507,
-      "dayChangePct": -0.7774693,
+      "price": 12680,
+      "dayChangePct": 1.3832254,
       "value": null,
       "invested": 0,
       "plPct": null,
@@ -19134,6 +19262,14 @@
         {
           "t": "2026-12-15",
           "c": 12605
+        },
+        {
+          "t": "2026-12-16",
+          "c": 12507
+        },
+        {
+          "t": "2026-12-17",
+          "c": 12680
         }
       ],
       "recentCalls": [
@@ -19141,9 +19277,17 @@
           "date": "2026-12-16",
           "stance": "Watch",
           "confidence": "Low",
-          "outcome": "pending",
-          "stockReturnPct": null,
-          "benchmarkReturnPct": null
+          "outcome": "unscored",
+          "stockReturnPct": 1.3832253937794858,
+          "benchmarkReturnPct": -0.02512983749372033
+        },
+        {
+          "date": "2026-12-16",
+          "stance": "Watch",
+          "confidence": "Low",
+          "outcome": "unscored",
+          "stockReturnPct": 0.7548669050456924,
+          "benchmarkReturnPct": -0.3526069810745547
         },
         {
           "date": "2026-12-15",
@@ -19192,14 +19336,6 @@
           "outcome": "unscored",
           "stockReturnPct": 1.4023892557690987,
           "benchmarkReturnPct": 0.05458852213631182
-        },
-        {
-          "date": "2026-12-04",
-          "stance": "Watch",
-          "confidence": "Low",
-          "outcome": "unscored",
-          "stockReturnPct": 5.412592882283929,
-          "benchmarkReturnPct": 0.865017568845361
         }
       ]
     }

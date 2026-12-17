@@ -45414,7 +45414,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 4290,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.4524886877828038,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45429,7 +45435,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 34.67,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.9428571428571342,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45444,7 +45456,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 211.2,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.4055456003018043,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45459,7 +45477,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 1244,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -1.1050162970029476,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45474,7 +45498,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 1511.3,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.5795133754537005,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45489,7 +45519,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 423,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.6925695504167106,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45504,7 +45540,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 537.8,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.10237319683572554,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45519,7 +45561,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 267.05,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.2511848341232312,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45534,7 +45582,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 200.21,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.0702206067948916,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45549,7 +45603,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 4414.7,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.6589447763235778,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45564,7 +45624,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 226.36,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -2.4184161745053223,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45579,7 +45645,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 1082.8,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -1.447164831164116,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45594,7 +45666,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 280.9,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -1.317407342350252,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45609,7 +45687,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 304.4,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.6700066800267255,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45624,7 +45708,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 330.05,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.5382248884787009,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45639,7 +45729,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 12680,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.7548669050456924,
+      "benchmarkReturnPct": -0.3526069810745547,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45654,7 +45750,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 4290,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45669,7 +45771,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 34.67,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.3449267030755876,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45684,7 +45792,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 211.2,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.308715269532156,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45699,7 +45813,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 1244,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.3225806451612856,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45714,7 +45834,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 1511.3,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.3231763619575334,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45729,7 +45855,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 423,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.04725897920604405,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45744,7 +45876,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 537.8,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.995305164319249,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45759,7 +45897,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 267.05,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.0978610637895292,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45774,7 +45918,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 200.21,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.34080088207286696,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45789,7 +45939,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 4414.7,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.4523727450304502,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45804,7 +45960,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 226.36,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.1852015168886112,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45819,7 +45981,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 1082.8,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 0.819366852886394,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45834,7 +46002,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 280.9,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": -0.39007092198581894,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45849,7 +46023,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 304.4,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.908269166387666,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45864,7 +46044,13 @@
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
-      "outcome": "pending"
+      "outcome": "unscored",
+      "evaluatedPrice": 330.05,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 2.547770700636942,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -45876,6 +46062,252 @@
       "priceAtCall": 12507,
       "indexSymbol": "^NSEI",
       "indexAtCall": 25666.7,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "unscored",
+      "evaluatedPrice": 12680,
+      "evaluatedIndexPrice": 25660.25,
+      "stockReturnPct": 1.3832253937794858,
+      "benchmarkReturnPct": -0.02512983749372033,
+      "benchmarked": true,
+      "evaluatedDate": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "LT",
+      "exchange": "NS",
+      "name": "Larsen & Toubro",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 4290,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "SCILAL",
+      "exchange": "NS",
+      "name": "SCI Land & Assets",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 34.67,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "JIOFIN",
+      "exchange": "NS",
+      "name": "Jio Financial Services",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 211.2,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "RELIANCE",
+      "exchange": "NS",
+      "name": "Reliance Industries",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 1244,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "PARAS",
+      "exchange": "NS",
+      "name": "Paras Defence & Space Technologies",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 1511.3,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "BEL",
+      "exchange": "NS",
+      "name": "Bharat Electronics",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 423,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "HINDZINC",
+      "exchange": "NS",
+      "name": "Hindustan Zinc",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 537.8,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "POWERGRID",
+      "exchange": "NS",
+      "name": "Power Grid Corporation of India",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 267.05,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "JWL",
+      "exchange": "NS",
+      "name": "Jupiter Wagons",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 200.21,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CPPLUS",
+      "exchange": "NS",
+      "name": "Aditya Infotech (CP PLUS)",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 4414.7,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "VEDL",
+      "exchange": "NS",
+      "name": "Vedanta",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 226.36,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "SBIN",
+      "exchange": "NS",
+      "name": "State Bank of India",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 1082.8,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "RECLTD",
+      "exchange": "NS",
+      "name": "REC Limited",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 280.9,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "ITC",
+      "exchange": "NS",
+      "name": "ITC",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 304.4,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "JSWINFRA",
+      "exchange": "NS",
+      "name": "JSW Infrastructure",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 330.05,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
+      "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
+      "keyNews": [],
+      "sources": [],
+      "outcome": "pending"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "DIXON",
+      "exchange": "NS",
+      "name": "Dixon Technologies",
+      "stance": "Watch",
+      "confidence": "Low",
+      "priceAtCall": 12680,
+      "indexSymbol": "^NSEI",
+      "indexAtCall": 25660.25,
       "reasoning": "Automated analysis was unavailable this run (model, credit, or parse error). Recorded as Watch, which is not scored.",
       "keyNews": [],
       "sources": [],
